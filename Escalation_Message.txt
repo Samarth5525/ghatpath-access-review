@@ -1,0 +1,29 @@
+**Task 2: Quarterly User Access Review**
+
+**To:** IT Team
+
+Hello IT Team,
+
+I have completed the Quarterly User Access Review as of 30 November 2026.
+
+The review identified six access-related findings involving former employees and expired contractors.
+
+**Most urgent issue:**
+
+Aarti Deshpande (GCL-0181) still had an enabled Directory account after leaving the company. Her last login was after her exit date. Two VPN sessions were also recorded after her exit date.
+
+Other findings:
+- Harshad Shaikh: Directory account still enabled after exit.
+- Seema Pujari: Directory and Booking Console accounts remained active after contract expiry.
+- Kailas Sawant: VPN account remained enabled after contract expiry.
+
+**Recommended actions:**
+- Revoke access to the identified accounts.
+- Investigate Aarti's post-exit login and VPN sessions.
+- Preserve relevant logs for investigation.
+- Confirm completion of corrective actions.
+
+Please review these findings and take the necessary action.
+
+Regards,  
+Access Review Team

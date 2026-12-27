@@ -1,0 +1,7 @@
+Person	System	Problem	What to do											
+Aarti Deshpande (GCL-0181)	VPN	Two VPN sessions recorded after exit date (VS100227 and VS100247)	Revoke VPN access and investigate post-exit sessions											
+Seema Pujari (CTR-04)	directory	Contract expired on 31 October 2026 but account is enabled	Disable within 1 working day and inform sponsor											
+Seema Pujari (CTR-04)	booking_console	Contract expired on 31 October 2026 but account status is Active	Disable within 1 working day and inform sponsor											
+Kailas Sawant (CTR-12)	vpn	Contract expired on 15 November 2026 but VPN account is enabled	Disable within 1 working day and inform sponsor											
+Aarti Deshpande (GCL-0181)	Directory	Account is still enabled after employee exit; last login was after exit date	Disable account and investigate post-exit access											
+Harshad Shaikh (GCL-0182)	Directory	Account is still enabled after employee exit	Disable account											
